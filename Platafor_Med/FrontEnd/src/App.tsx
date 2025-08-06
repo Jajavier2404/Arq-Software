@@ -1,8 +1,6 @@
-import Home from "./pages/home"
-import './App.css'
+import Home from "./Pages/home"
 
 function App() {
-
   return (
     <>
       <Home />
